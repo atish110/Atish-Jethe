@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unity Ads Control Panel</string>
+    <string name="dashboard_header_title">UNITY ADS</string>
+    <string name="dashboard_header_subtitle">Control Panel &amp; SDK Monitor</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_revenue">Revenue</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="btn_interstitial">INTERSTITIAL</string>
+    <string name="btn_show_interstitial">SHOW AD</string>
+    <string name="btn_rewarded">REWARDED</string>
+    <string name="btn_show_rewarded">WATCH AD</string>
+    <string name="btn_banner_load">Load Banner</string>
+    <string name="btn_banner_show">Show Banner</string>
+    <string name="btn_banner_remove">Remove</string>
+    <string name="btn_init_sdk">Initialize SDK</string>
+    <string name="btn_stop">Stop</string>
+    <string name="label_sdk_status">Unity SDK</string>
+    <string name="label_test_mode_on">TEST MODE ON</string>
+    <string name="label_test_mode_off">LIVE MODE</string>
+    <string name="label_last_result">Last Ad Request Result</string>
+    <string name="label_rewards_earned">Rewards Earned</string>
+    <string name="label_rewards_sub">Granted only after full completion</string>
+    <string name="label_banner_section">Banner Placement</string>
+    <string name="label_banner_live">LIVE BANNER</string>
+    <string name="label_recent_logs">Recent SDK Activity</string>
+    <string name="btn_view_all">View All</string>
+    <string name="safety_footer_title">Policy &amp; Safety Notice</string>
+    <string name="safety_footer_body">Test ads stay ON by default during development. Never generate artificial impressions or clicks, never click your own ads, and avoid VPN traffic manipulation. Production ads must serve real users in apps providing genuine value.</string>
+
+    <!-- Revenue -->
+    <string name="revenue_title">Revenue Dashboard</string>
+    <string name="revenue_subtitle">Live data from Unity Monetization Reporting API</string>
+    <string name="revenue_empty_title">Connect Reporting API</string>
+    <string name="revenue_empty_body">Enter your Unity Organization Core ID and Monetization Stats API Key in Settings to view real impressions, revenue, eCPM, and rewarded completions. Test impressions are never fabricated or counted as earnings.</string>
+    <string name="revenue_btn_open_settings">Open Settings</string>
+    <string name="revenue_btn_refresh">Refresh Stats</string>
+    <string name="metric_impressions">Impressions</string>
+    <string name="metric_revenue">Est. Revenue</string>
+    <string name="metric_ecpm">eCPM</string>
+    <string name="metric_rewarded_completions">Rewarded Done</string>
+    <string name="chart_title">Date-Wise Revenue</string>
+    <string name="chart_empty">No revenue points in selected range</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Testing &amp; SDK Logs</string>
+    <string name="logs_empty_title">No events recorded yet</string>
+    <string name="logs_empty_desc">SDK initialization, ad loads, impressions, completions, and errors appear here with timestamps.</string>
+    <string name="btn_test_interstitial">Test Interstitial</string>
+    <string name="btn_test_rewarded">Test Rewarded</string>
+    <string name="btn_test_banner">Test Banner</string>
+    <string name="cd_copy_logs">Copy sanitized logs</string>
+    <string name="cd_clear_logs">Clear activity logs</string>
+    <string name="cd_app_logo">Unity Ads Control Panel icon</string>
+    <string name="filter_all">All</string>
+    <string name="filter_sdk">SDK</string>
+    <string name="filter_ads">Ads</string>
+    <string name="filter_revenue">Revenue</string>
+    <string name="filter_errors">Errors</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Unity Ads Configuration</string>
+    <string name="settings_subtitle">Encrypted locally on device with Android Keystore (AES-256-GCM) and DataStore.</string>
+    <string name="settings_ad_ids_section">SDK &amp; Placement IDs</string>
+    <string name="field_game_id">Unity Game ID (Android)</string>
+    <string name="field_interstitial_id">Android Interstitial Ad Unit ID</string>
+    <string name="field_rewarded_id">Android Rewarded Ad Unit ID</string>
+    <string name="field_banner_id">Android Banner Ad Unit ID</string>
+    <string name="toggle_test_mode">Test Mode</string>
+    <string name="toggle_test_mode_desc">Serves safe Unity test ads during development (ON by default).</string>
+    <string name="warning_live_mode">Test Mode is OFF. Keep Test Mode ON during development to avoid invalid traffic and Unity Ads policy violations.</string>
+    <string name="warning_restart_required">Game ID or Test Mode changed after SDK initialization. Close and reopen the app to reinitialize Unity Ads cleanly.</string>
+    <string name="settings_reporting_section">Monetization Reporting API (Optional)</string>
+    <string name="settings_reporting_subtitle">Used solely to fetch real earnings on the Revenue tab. Never logged.</string>
+    <string name="field_org_core_id">Organization Core ID</string>
+    <string name="field_stats_api_key">Monetization Stats API Key</string>
+    <string name="btn_save_settings">Save Configuration</string>
+    <string name="btn_reset_settings">Reset</string>
+    <string name="settings_security_title">Security &amp; Runtime</string>
+    <string name="cd_toggle_mask">Toggle secret visibility</string>
+</resources>

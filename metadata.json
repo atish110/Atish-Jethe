@@ -1,0 +1,6 @@
+{
+  "name": "Unity Ads Control Panel",
+  "description": "Native Android control panel for Unity Ads SDK initialization, Interstitial/Rewarded/Banner testing, secure local configuration, live callback logs, and official Monetization Reporting API stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
